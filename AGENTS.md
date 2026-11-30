@@ -6,6 +6,8 @@
 
 在仓库根目录使用 PowerShell。首次安装用 `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\setup-windows.ps1`。安装完成后，在进行构建的 PowerShell 会话内运行 `.\setup-windows.ps1 -Check` 以校验工具并刷新该会话的 PATH。若当前执行策略限制脚本，参考 [Windows 安装与烧录](docs/windows-setup.md) 中的同进程调用示例。
 
+完整 Windows 安装包的 `docs/pdf/` 提供比赛规则、赛场图和 ProgISP 烧录资料。核对起点、火号和赛场尺寸时，查看比赛规则第 3 页的场地图。
+
 ## 构建和回归
 
 进入对应目录执行命令。开始前确认用户要处理哪台车和哪些火号。

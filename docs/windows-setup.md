@@ -2,7 +2,7 @@
 
 需要 x64 Windows 10 或 11、网络和 Microsoft WinGet。首次安装可能出现 Windows 管理员授权弹窗。WinGet 缺失时，先安装微软的 [App Installer](https://aka.ms/getwinget)。
 
-1. 从 [Windows 工具包发布页](https://github.com/czx666-ai/ercc-fire-fighter/releases/tag/windows-tools-v1) 下载 `ercc-fire-fighter-windows.zip`，完整解压后双击 `setup-windows.cmd`。已经克隆仓库时，可直接从仓库根目录运行同一个入口，烧录工具包会自动下载。
+1. 从 [Windows 工具包发布页](https://github.com/czx666-ai/ercc-fire-fighter/releases/tag/windows-tools-v2) 下载 `ercc-fire-fighter-windows.zip`，完整解压后双击 `setup-windows.cmd`。已经克隆仓库时，可直接从仓库根目录运行同一个入口，烧录工具包会自动下载。
 2. 等待显示 `Ready`。安装会检测并使用已有的 Git、Python 3.10+、SDCC 4.3.0、PackIHX 和 GCC，补上缺失的工具。没有 GCC 时通过 MSYS2 安装 UCRT64 GCC。Windows 上位机使用系统 .NET Framework 4.x 的 C# 编译器。
 3. 用新终端打开工程。Agent 从根目录的 [AGENTS.md](../AGENTS.md) 接手。ProgISP 和 Zadig 路径会写到终端输出，默认目录为 `%LOCALAPPDATA%\ERCC-Fire-Fighter\burn-tools-v1`。
 
@@ -25,6 +25,8 @@ Set-ExecutionPolicy -Scope Process Bypass
 4. 手动选中当前任务的 HEX，用 **Load Flash** 载入。检查工程名、火号和文件路径，使用擦除、写入 Flash、校验 Flash 所需选项。烧录完成后看校验结果。保持熔丝位和锁定位选项关闭，除非目标硬件明确要求改动。
 
 ## 工具来源
+
+完整安装包的 `docs/pdf/` 集中收录第 16 届中国教育机器人大赛「机器人智能消防」规则，以及 ProgISP 使用说明书和 ISP 编程模式排查资料。比赛规则第 3 页有赛场图。
 
 ProgISP 使用含原许可和说明书的完整 1.72 发行包。首次使用时重新选工程和 HEX，以免沿用发行包里的历史设置。 [ProgISP 发行包镜像](https://w.electrodragon.com/w/File:Progisp1.72.zip)
 
